@@ -44,7 +44,7 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 
 | Language | Share | |
 |---|--:|---|
-| Python | 47.7% | `███████████████████` |
+| Python | 47.8% | `███████████████████` |
 | TypeScript | 20.7% | `████████` |
 | MQL5 | 10.1% | `████` |
 | HTML | 4.5% | `██` |
@@ -53,7 +53,7 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 | Shell | 2.3% | `█` |
 | Jupyter Notebook | 1.9% | `█` |
 
-<sub>Generated 07 Dec 2026 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
+<sub>Generated 08 Dec 2026 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
 
 <!-- stats:end -->
 
