@@ -10,12 +10,12 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 
 <!-- stats:start -->
 
-![Commits](https://img.shields.io/static/v1?label=Commits&message=7%2C913&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C060&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
+![Commits](https://img.shields.io/static/v1?label=Commits&message=7%2C928&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C075&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
 
 | | |
 |---|---|
-| Commits, all repositories | **7,913** (5,452 in 2026) |
-| Contributions, all time | **8,060** |
+| Commits, all repositories | **7,928** (5,467 in 2026) |
+| Contributions, all time | **8,075** |
 | Pull requests merged | **6** (31 to repositories I don't own) |
 | Repositories | **95** (41 private) |
 | Forks maintained | **17** |
@@ -35,7 +35,7 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 | Area | Share | Visibility |
 |---|--:|---|
 | Trading systems | 45% | public + private |
-| Tooling / other | 33% | public + private |
+| Tooling / other | 32% | public + private |
 | Healthcare | 21% | public + private |
 | Blockchain | 1% | public + private |
 | Networking / infra | 1% | public + private |
@@ -53,7 +53,7 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 | Shell | 2.3% | `█` |
 | Jupyter Notebook | 1.9% | `█` |
 
-<sub>Generated 13 Dec 2026 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
+<sub>Generated 14 Dec 2026 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
 
 <!-- stats:end -->
 
