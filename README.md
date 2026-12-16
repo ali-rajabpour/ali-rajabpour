@@ -10,23 +10,23 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 
 <!-- stats:start -->
 
-![Commits](https://img.shields.io/static/v1?label=Commits&message=7%2C932&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C079&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
+![Commits](https://img.shields.io/static/v1?label=Commits&message=7%2C933&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C080&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
 
 | | |
 |---|---|
-| Commits, all repositories | **7,932** (5,471 in 2026) |
-| Contributions, all time | **8,079** |
+| Commits, all repositories | **7,933** (5,472 in 2026) |
+| Contributions, all time | **8,080** |
 | Pull requests merged | **6** (31 to repositories I don't own) |
 | Repositories | **95** (41 private) |
 | Forks maintained | **17** |
 | Repositories touched in 2026 | **77** |
-| Organizations | **3** (6 further repositories, 819 commits) |
+| Organizations | **3** (6 further repositories, 820 commits) |
 
 **Organizations I build in**
 
 | Organization | Repositories | Commits | Work |
 |---|---|--:|---|
-| Healthcare client | 2 private | 579 | Clinic web platform |
+| Healthcare client | 2 private | 580 | Clinic web platform |
 | AITB | 3 private | 232 | Crypto trading automation |
 | Trading client | 1 private | 8 | MQL5 strategy development |
 
