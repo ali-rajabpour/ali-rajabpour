@@ -14,12 +14,12 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 
 | | |
 |---|---|
-| Commits, all repositories | **8,023** (5,562 in 2026) |
+| Commits, all repositories | **8,023** (0 in 2027) |
 | Contributions, all time | **8,170** |
 | Pull requests merged | **6** (31 to repositories I don't own) |
 | Repositories | **95** (41 private) |
 | Forks maintained | **17** |
-| Repositories touched in 2026 | **79** |
+| Repositories touched in 2027 | **0** |
 | Organizations | **3** (6 further repositories, 870 commits) |
 
 **Organizations I build in**
@@ -53,7 +53,7 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 | Solidity | 2.2% | `█` |
 | Jupyter Notebook | 1.8% | `█` |
 
-<sub>Generated 31 Dec 2026 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
+<sub>Generated 01 Jan 2027 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
 
 <!-- stats:end -->
 
