@@ -10,23 +10,23 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 
 <!-- stats:start -->
 
-![Commits](https://img.shields.io/static/v1?label=Commits&message=8%2C023&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C170&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
+![Commits](https://img.shields.io/static/v1?label=Commits&message=8%2C041&color=12a594&style=flat-square) ![Contributions](https://img.shields.io/static/v1?label=Contributions&message=8%2C188&color=414a5a&style=flat-square) ![PRs merged](https://img.shields.io/static/v1?label=PRs%20merged&message=6&color=b8842f&style=flat-square) ![Repositories](https://img.shields.io/static/v1?label=Repositories&message=95&color=414a5a&style=flat-square) ![Organizations](https://img.shields.io/static/v1?label=Organizations&message=3&color=414a5a&style=flat-square)
 
 | | |
 |---|---|
-| Commits, all repositories | **8,023** (0 in 2027) |
-| Contributions, all time | **8,170** |
+| Commits, all repositories | **8,041** (16 in 2027) |
+| Contributions, all time | **8,188** |
 | Pull requests merged | **6** (31 to repositories I don't own) |
 | Repositories | **95** (41 private) |
 | Forks maintained | **17** |
-| Repositories touched in 2027 | **0** |
-| Organizations | **3** (6 further repositories, 870 commits) |
+| Repositories touched in 2027 | **6** |
+| Organizations | **3** (6 further repositories, 874 commits) |
 
 **Organizations I build in**
 
 | Organization | Repositories | Commits | Work |
 |---|---|--:|---|
-| Healthcare client | 2 private | 628 | Clinic web platform |
+| Healthcare client | 2 private | 632 | Clinic web platform |
 | AITB | 3 private | 234 | Crypto trading automation |
 | Trading client | 1 private | 8 | MQL5 strategy development |
 
@@ -47,13 +47,13 @@ Medical doctor. I write software for clinical work, automated trading, and the i
 | Python | 47.4% | `███████████████████` |
 | TypeScript | 20.3% | `████████` |
 | MQL5 | 9.9% | `████` |
-| HTML | 5.4% | `██` |
+| HTML | 5.3% | `██` |
 | PHP | 4.1% | `██` |
 | Shell | 2.3% | `█` |
 | Solidity | 2.2% | `█` |
 | Jupyter Notebook | 1.8% | `█` |
 
-<sub>Generated 01 Jan 2027 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
+<sub>Generated 02 Jan 2027 by [`scripts/profile_stats.py`](scripts/profile_stats.py). Private repositories are counted, never named beyond the list below.</sub>
 
 <!-- stats:end -->
 
